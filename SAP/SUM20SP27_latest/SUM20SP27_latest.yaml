@@ -1,0 +1,15 @@
+---
+# Updated 12122026
+
+name:                                  'SUM20SP27_4'
+target:                                'SUM20SP27_4'
+version:                               004
+
+materials:
+
+  media:
+  # SUM
+  - name:                              "Patch 4 for SOFTWARE UPDATE MANAGER 2.0 SP27 (Linux on x86_64)"
+    archive:                           SUM20SP27_4-80002456.SAR
+    download:                          false
+    url:                               https://softwaredownloads.sap.com/file/0020000001083662026
